@@ -103,10 +103,10 @@ Typical log with no method defined as input:
 This is a problem, the application architecture need to be reviewed and the SQL query adapted to fetch some rows.    
 
 <a name="Customization "></a>
-#Customization of the SQL query
-Depending on your Struts appplication, different pattern may be used.
-If the default configuration does not define any alternate input method, it is necessary to find alternate SQL query. 
-Then, to take it into account, just duplicate it **sql_queries_for_struts_alternate_input** module.    
+## Customization of the SQL query
+Depending on your Struts appplication, different pattern may be used.    
+If the default configuration does not define any alternate input method, it is necessary to find alternate SQL query.    
+Then, to take it into account, just duplicate it **sql_queries_for_struts_alternate_input** module.     
 The active SQL query is the one returned by **get_input_method_mangling_query4() function.**
 
 <a name="expect"></a>

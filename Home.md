@@ -77,9 +77,15 @@ in other circumstance , the following message could also be found :
 
 2) Check in **ApplicationExtensions.log** that the extension processed correctly (no error) and that a decent number of methods have been defined as input.      
 
-Typical log as follow:     
+Typical successful log snippet as follow:     
 
-TOBE
+ 2018-06-22 00:15:46,947 	INFO	MODULMSG ; Body	Running plugin com.castsoftware.labs.dataflow.for.apache.struts...    
+ 2018-06-22 00:15:46,947 	INFO	MODULMSG ; Body	CAST BLACKBOX BUILDER 1.0 (Jun 2018)    
+ 2018-06-22 00:15:47,276 	INFO	MODULMSG ; Body    	********************************************************************************    
+ 2018-06-22 00:15:47,277 	INFO	MODULMSG ; Body	**Final summary : generated input blackboxes for 546 methods of 90 classes.**    
+ 2018-06-22 00:15:47,277 	INFO	MODULMSG ; Body     	********************************************************************************    
+...    
+ 2018-06-22 00:15:47,388 	INFO	MODULMSG ; Body	Done running plugin com.castsoftware.labs.dataflow.for.apache.struts.    
 
 
 Typical log with no method defined as input:   
@@ -88,8 +94,7 @@ Typical log with no method defined as input:
  2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body    	********************************************************************************    
  2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body	Final summary : generated input blackboxes for 0 methods of 0 classes.    
  2018-06-22 13:21:55,320 	INFO	MODULMSG ; Body    	 ********************************************************************************    
- 2018-06-22 13:21:55,321 	INFO	MODULMSG ; Body	OPTION 1 KO: CANNOT Saving results with get_intermediate_file alternate_input_for_Struts_XYZ    
- 2018-06-22 13:21:55,321 	INFO	MODULMSG ; Body	OPTION 2 : TOBE Saving results to XML output file D:\SOURCES\DEV\com.castsoftware.labs.dataflow.for.apache.struts\output\alternate_input_for_Struts_XYZ.blackbox.xml    
+...     
  2018-06-22 13:21:55,361 	INFO	MODULMSG ; Body	Done running plugin     com.castsoftware.labs.dataflow.for.apache.struts.    
 
 This is a problem, the application architecture need to be reviewed and the SQL query adapted to fetch some rows.    

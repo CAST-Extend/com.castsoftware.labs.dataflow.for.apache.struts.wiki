@@ -120,9 +120,10 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
+- Provided query does not filter on application id : to be used on triplet with a single application    
 - Support Struts 1.x only    
 - only one pattern of Struts implementation is addressed. Other patterns just need you to adapt the SQL query where clauses, the rest of the extension remain unchanged.    
-- limited testing / exposition to miscellaneous patterns.    
+- limited testing / exposition to miscellaneous Struts patterns.    
 
 ## Release Notes
 

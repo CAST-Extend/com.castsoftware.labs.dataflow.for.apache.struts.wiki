@@ -13,6 +13,7 @@ The extension is published under GNU LGPL v3 open source license
    - [Source preparation and analysis configuration instructions](#preparation)
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
+   - [Customization of SQL query](#Customization)
 - [What results can you expect?](#expect)
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
@@ -66,9 +67,11 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the custom blackbox named **TOBE** has been loaded correctly         
-2018-06-07 17:28:48,647 INFO  CastIL.Application **AddBlackbox Adding blackbox**  C:\ProgramData\CAST\CAST\Extensions\**com.castsoftware.labs.dataflow.for.apache.struts.2.1.1**    
-2018-06-07 17:28:48,652 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating XXXXXXXXXXX**    
+1) Check that the custom blackbox named **alternate_input_for_Struts_XYZ** has been loaded correctly  
+around line 10 :       
+2018-06-07 17:28:48,647 INFO  CastIL.Application **AddBlackbox Adding blackbox**  2018-06-22 22:38:17,983 INFO  SecurityAnalyzer.Processor LoadBlackboxesForApplication Load custom blackbox files     
+2018-06-22 22:38:17,987 INFO  CastIL.Application AddBlackbox Adding blackbox C:\ProgramData\CAST\CAST\8.3\blackboxes\alternate_input_for_Struts_XYZ.blackbox.xml      
+2018-06-22 22:38:17,997 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating alternate_input_for_Struts_XYZ**      
 2018-06-07 17:28:48,713 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Log.write([cast#lib]!!0)    
 ...    
 
@@ -99,6 +102,12 @@ Typical log with no method defined as input:
 
 This is a problem, the application architecture need to be reviewed and the SQL query adapted to fetch some rows.    
 
+<a name="Customization "></a>
+#Customization of the SQL query
+Depending on your Struts appplication, different pattern may be used.
+If the default configuration does not define any alternate input method, it is necessary to find alternate SQL query. 
+Then, to take it into account, just duplicate it **sql_queries_for_struts_alternate_input** module.    
+The active SQL query is the one returned by **get_input_method_mangling_query4() function.**
 
 <a name="expect"></a>
 # What results can you expect?
@@ -121,8 +130,9 @@ none
 # Limitations and potential enhancements
 
 - Provided query does not filter on application id : to be used on triplet with a single application    
-- Support Struts 1.x only    
-- only one pattern of Struts implementation is addressed. Other patterns just need you to adapt the SQL query where clauses, the rest of the extension remain unchanged.    
+**- Support Struts 1.x only**    
+- only one pattern of Struts implementation is addressed. Other patterns just need you to adapt the SQL query where clauses, the rest of the extension remain unchanged.
+- Blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**, which is valid for all applications running on the server. Generation in a custom extension blackbox, would be preferable (KO for now, see Jira SCRAIP-32754 and SCRAIP-32755).     
 - limited testing / exposition to miscellaneous Struts patterns.    
 
 ## Release Notes

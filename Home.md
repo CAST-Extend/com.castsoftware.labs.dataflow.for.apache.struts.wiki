@@ -15,7 +15,8 @@ The extension is published under GNU LGPL v3 open source license
    - [Checks to be performed upon analysis](#Checks)
    - [Customization of SQL query](#Customization)
 - [What results can you expect?](#expect)
-   - [List of quality rules](#rules)
+  - [Dataflow quality rules enabled](#Dataflow) 
+  - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 
@@ -113,8 +114,14 @@ The active SQL query is the one returned by **get_input_method_mangling_query4()
 <a name="expect"></a>
 # What results can you expect?
 
+<a name="Dataflow"></a>
+## Dataflow quality rules enabled
+
 Flaw search will be enabled for JEE applications using Apache Struts as presentation layer.    
-Without alternate input definition, the search cannot reach a caller of a input method, and thus the scope of Dataflow quality rules will be zero or limited to other input patterns.     
+Without alternate input definition, the search (starting from resource access) cannot reach a caller of a input method, and thus the scope of Dataflow quality rules will be zero or limited to other input patterns.   
+
+Defining alternate input definition with this extension, will allow the Dataflow engine reach input methods.
+The total is "The number of methods calling user input methods". It will be populated thanks to this extension, provided the SQL query return rows.     
 
 <a name="rules"></a>
 ## List of quality rules

@@ -142,6 +142,7 @@ none
 - only one pattern of Struts implementation is addressed. Other patterns just need you to adapt the SQL query where clauses, the rest of the extension remain unchanged.
 - Blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**, which is valid for all applications running on the server. Generation in a custom extension blackbox, would be preferable (KO for now, see Jira SCRAIP-32754 and SCRAIP-32755).     
 - limited testing / exposition to miscellaneous Struts patterns.    
+- Implement a statistic check at after_snapshot extension point : identify the flaws found thanks to alternate input, versus the flaws found thanks to rest of input definition (predefined methods and on-the-fly blackboxing). This is a matter to check in dss_metric_results (TBC) which violations start with any of the generated input methods.    
 
 ## Release Notes
 
@@ -158,5 +159,8 @@ none
 * Alternate destination folder, as custom extension blackbox folder is not yet taken into account by DataflowRunner (8.3.3, 8.3.4)
 
 ## Version 2.2.1 Release Notes
+* Important fix - in file is generated in 8.3 folder, but with no extension. As a result it generates a WARN in SecurityAnalyzer.log, and blackbox definitions are not loaded. Fixed in this release.
+
+## Version 2.3.0 Release Notes
 * Some future enhancement
 

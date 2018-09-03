@@ -159,7 +159,7 @@ none
 * Alternate destination folder, as custom extension blackbox folder is not yet taken into account by DataflowRunner (8.3.3, 8.3.4)
 
 ## Version 2.2.1 Release Notes
-* Important fix - blackbox file was generated in 8.3 folder,  <span style="color:red">but with no file extension</span>. As a result it generates a WARN in SecurityAnalyzer.log, and blackbox definitions are not loaded. Fixed in this release.
+* Important fix - blackbox file was generated in 8.3 folder, _**but with no extension**_. As a result it generates a WARN in SecurityAnalyzer.log, and blackbox definitions are not loaded. Fixed in this release.
 
 ## Version 2.3.0 Release Notes
 * Some future enhancement

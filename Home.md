@@ -32,16 +32,17 @@ When your JEE application uses Apache Struts as presentation layer, and you want
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.3 and above, and will be also in future versions.
+This extension is compatible with all AIP versions from 8.3.5 and above.
+
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 | Oracle | Microsoft |
-| -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+| CAST AIP release       | CSS 2.0 | CSS 3.0 | Oracle | Microsoft |
+| -----------------------|:-------:|:-------:|:------:|:---------:|
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) |  ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 
 <a name="Configuration"></a>

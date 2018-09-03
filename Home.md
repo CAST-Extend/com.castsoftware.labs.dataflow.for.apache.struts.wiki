@@ -26,13 +26,13 @@ This extension provides an automation for the creation of alternate input method
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses Apache Struts as presentation layer, and you want to enable User input check Data flow analyzer.
+When your JEE application uses **Apache Struts v1.x** as presentation layer, and you want to enable User Input Data Flow Security analyzer.
 
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from *8.3.5* and above.    
+This extension is compatible with all AIP versions from **8.3.5** and above.    
 8.3.5 (or above) is required, because of custom extension blackbox loading is available in 8.3.5 onwards.     
 A degraded mode can be available on lower 8.3.x versions, upon request.
 

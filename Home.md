@@ -126,7 +126,7 @@ The total is "The number of methods calling user input methods". It will be popu
 <a name="rules"></a>
 ## List of quality rules
 
-none
+none (this extension does not bring new QR, but it allow standard QRs computed by Dataflow to be accurate thanks to defined input methods).
 
 
 <a name="KnownIssues"></a>
@@ -137,9 +137,9 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- Provided query does not filter on application id : to be used on triplet with a single application    
+- Provided SQL query does not filter on application id : to be used on triplet with a single application    
 **- Support Struts 1.x only**    
-- only one pattern of Struts implementation is addressed. Other patterns just need you to adapt the SQL query where clauses, the rest of the extension remain unchanged.
+- only one pattern of Struts implementation is addressed. Other patterns just need you to adapt the SQL query where clauses, the rest of the extension remains unchanged.
 - Blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**, which is valid for all applications running on the server. Generation in a custom extension blackbox, would be preferable (KO for now, see Jira SCRAIP-32754 and SCRAIP-32755).     
 - limited testing / exposition to miscellaneous Struts patterns.    
 - Implement a statistic check at after_snapshot extension point : identify the flaws found thanks to alternate input, versus the flaws found thanks to rest of input definition (predefined methods and on-the-fly blackboxing). This is a matter to check in dss_metric_results (TBC) which violations start with any of the generated input methods.    

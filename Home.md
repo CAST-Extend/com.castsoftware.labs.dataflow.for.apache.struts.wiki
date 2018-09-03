@@ -32,7 +32,9 @@ When your JEE application uses Apache Struts as presentation layer, and you want
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.5 and above.
+This extension is compatible with all AIP versions from *8.3.5* and above.    
+8.3.5 (or above) is required, because of custom extension blackbox loading is available in 8.3.5 onwards.     
+A degraded mode can be available on lower 8.3.x versions, upon request.
 
 
 <a name="SupportedDBMS"></a>

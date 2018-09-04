@@ -33,8 +33,8 @@ When your JEE application uses **Apache Struts v1.x** as presentation layer, and
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from **8.3.5** and above.    
-8.3.5 (or above) is required, because of custom extension blackbox loading is available in 8.3.5 onwards.     
-A degraded mode can be available on lower 8.3.x versions, upon request.
+8.3.5 (or above) is required, because of custom extension blackbox loading feature is available in 8.3.5 onwards.     
+A degraded mode can be available on lower 8.3.x releases, upon request (require a small change in the extension code).    
 
 
 <a name="SupportedDBMS"></a>
@@ -162,7 +162,7 @@ none
 * Alternate destination folder, as custom extension blackbox folder is not yet taken into account by DataflowRunner (8.3.3, 8.3.4)
 
 ## Version 2.2.1 Release Notes
-* Important fix - blackbox file was generated in 8.3 folder, _**but with no extension**_. As a result it generates a WARN in SecurityAnalyzer.log, and blackbox definitions are not loaded. Fixed in this release.
+* Important fix - blackbox file was generated in 8.3 folder, _**but with no extension**_. As a result it generates a WARN in SecurityAnalyzer.log, and blackbox definitions are not loaded. Fixed in this release.     
 
 ## Version 2.3.0 Release Notes
 * Some future enhancement

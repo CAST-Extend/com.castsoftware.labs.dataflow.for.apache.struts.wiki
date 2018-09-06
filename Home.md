@@ -19,6 +19,7 @@ The extension is published under GNU LGPL v3 open source license
   - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release notes](#ReleaseNotes)
 
 <a name="introduction"></a>
 # Introduction 
@@ -147,6 +148,7 @@ none
 - limited testing / exposition to miscellaneous Struts patterns.    
 - Implement a statistic check at after_snapshot extension point : identify the flaws found thanks to alternate input, versus the flaws found thanks to rest of input definition (predefined methods and on-the-fly blackboxing). This is a matter to check in dss_metric_results (TBC) which violations start with any of the generated input methods.    
 
+<a name="ReleaseNotes"></a>
 ## Release Notes
 
 ## Version 2.1.0 Release Notes

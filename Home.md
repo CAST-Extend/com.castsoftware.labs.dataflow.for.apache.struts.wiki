@@ -166,6 +166,10 @@ none
 ## Version 2.2.1 Release Notes
 * Important fix - blackbox file was generated in 8.3 folder, _**but with no extension**_. As a result it generates a WARN in SecurityAnalyzer.log, and blackbox definitions are not loaded. Fixed in this release.     
 
+## Version 2.2.2 Release Notes
+* An empty blackbox file was generated in BytecodeFolder : com.castsoftware.labs.dataflow.for.apache.struts\alternate_input_for_Struts_XYZ.blackbox.xml
+ This empty file is no more generated.
+
 ## Version 2.3.0 Release Notes
 * Some future enhancement
 

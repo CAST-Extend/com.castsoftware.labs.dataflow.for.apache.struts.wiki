@@ -168,8 +168,9 @@ none
 
 ## Version 2.2.2 Release Notes
 * An empty blackbox file was generated in BytecodeFolder : com.castsoftware.labs.dataflow.for.apache.struts\alternate_input_for_Struts_XYZ.blackbox.xml
- This empty file is no more generated.
+ This empty file is no more generated.     
+Single blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**.    
 
 ## Version 2.3.0 Release Notes
-* Some future enhancement
+* Some future enhancement (generation in different folders, depending on AIP version requirements).     
 

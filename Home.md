@@ -171,6 +171,10 @@ none
  This empty file is no more generated.     
 Single blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**.    
 
+## Version 2.2.3 Release Notes
+* Exception management for FileNotFoundError
+* Path for blackbox file folder: for 8.3.5+ blackbox is generated in subfolder of ByteCode folder.
+
 ## Version 2.3.0 Release Notes
 * Some future enhancement (generation in different folders, depending on AIP version requirements).     
 

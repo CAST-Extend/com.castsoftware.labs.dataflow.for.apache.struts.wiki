@@ -34,8 +34,8 @@ When your JEE application uses **Apache Struts v1.x** as presentation layer, and
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from **8.3.5** and above.    
-8.3.5 (or above) is required, because of custom extension blackbox loading feature is available in 8.3.5 onwards.     
-A degraded mode can be available on lower 8.3.x releases, upon request (require a small change in the extension code).    
+8.3.5 (or above) is required for optimal behavior, because of custom extension blackbox loading feature is available in 8.3.5 onwards : the blackbox file is generated in a bufolder of the ByteCode folder.      
+A degraded mode is available on lower 8.3.x releases : the blackbox file is generated in a the general 8.3 folder, that is **C:\ProgramData\CAST\CAST\8.3\blackboxes folder** (visible to all applications analyzed in the same server).          
 
 
 <a name="SupportedDBMS"></a>
@@ -51,7 +51,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="Configuration"></a>
 # Configuration instructions
 
-Once registered, this extension is integrated to the normal process of CAST analysis.
+Once registered, this extension is integrated to the normal process of CAST analysis.     
+However, the AIA is due to check and tune the SQL request responsible to list the input methods, for each application specific need.     
 
 <a name="Operation"></a>
 # Operation instructions
@@ -173,8 +174,9 @@ Single blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes f
 
 ## Version 2.2.3 Release Notes
 * Exception management for FileNotFoundError
-* Path for blackbox file folder: for 8.3.5+ blackbox is generated in subfolder of ByteCode folder.
+* Path for blackbox file folder: for 8.3.5+ blackbox is generated in subfolder of ByteCode folder.     
+For 8.3.3 and 8.3.4, the blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**.     
 
 ## Version 2.3.0 Release Notes
-* Some future enhancement (generation in different folders, depending on AIP version requirements).     
+* Some future enhancement TBD      
 

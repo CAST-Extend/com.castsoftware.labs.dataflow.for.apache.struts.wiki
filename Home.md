@@ -33,7 +33,7 @@ When your JEE application uses **Apache Struts v1.x** as presentation layer, and
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from **8.3.5** and above.    
+This extension is compatible with all AIP versions from **8.3.5** and above, but need **8.3.10** or above for full automation.    
 8.3.5 (or above) is required for optimal behavior, because of custom extension blackbox loading feature is available in 8.3.5 onwards : the blackbox file is generated in a bufolder of the ByteCode folder.      
 A degraded mode is available on lower 8.3.x releases : the blackbox file is generated in a the general 8.3 folder, that is **C:\ProgramData\CAST\CAST\8.3\blackboxes folder** (visible to all applications analyzed in the same server).          
 
@@ -176,6 +176,7 @@ Single blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes f
 * Exception management for FileNotFoundError
 * Path for blackbox file folder: for 8.3.5+ blackbox is generated in subfolder of ByteCode folder.     
 For 8.3.3 and 8.3.4, the blackbox file is generated in **C:\ProgramData\CAST\CAST\8.3\blackboxes folder**.     
+*  Tested on 8.3.10, which fixes the CSV : the mangling is now always present (not the case in previous versions.    
 
 ## Version 2.3.0 Release Notes
 * Some future enhancement TBD      
